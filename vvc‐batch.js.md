@@ -1,7 +1,8 @@
+Procees a Batch of Files through 
 ```
-const fs 			= require('fs')
+const fs 		= require('fs')
 const axios 		= require('axios')    ;
-const path 			= require('path');
+const path 		= require('path');
 const vvsUrl 		= 'http://137.220.51.183:7300/exec/vv'
 const fileListPath 	= 'dir.txt'; 							// list of export file names to be processed
 //var start = new Date().getTime();		   
