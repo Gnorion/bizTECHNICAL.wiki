@@ -1,5 +1,5 @@
 Generic JSON compare using xdeep-diff
-``
+```
 const fs = require('fs');
 const diff = require('deep-diff');
 let folder = 'J:\\Dropbox\\Logiki\\Backus\\DATA\\EMP Empty Cases\\'
