@@ -3,4 +3,4 @@
 js file|Description
 -|-
 [[vvc.js]] | Single execution of the Validation engine on the server
-[[vvc-batch.js]] |Batch execution of Validation engine on the server
+[[vvc‐batch.js]] |Batch execution of Validation engine on the server
