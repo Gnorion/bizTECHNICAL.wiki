@@ -1,6 +1,6 @@
 * MEP added Impact Analysis questions in Appendix A
 * MEP added scoring grid in Appendix B
-* MEP added vendor support for validation as of 2021 in Appendix C
+* MEP added vendor support for validation as of 2021 in Appendix C (with extra line for BVR)
 
 # SECTION 1 Specific Detailed Questions
 
@@ -192,5 +192,5 @@ Plugin Support | 3 |   |   |   |   |   |  
 
 # Appendix C Vendor support for validation
 
-![image](https://github.com/user-attachments/assets/a5504831-75bc-4b0b-87af-d955d161ee88)
+![image](https://github.com/user-attachments/assets/9227594d-d325-4e5f-b498-6b129389ad3a)
 
