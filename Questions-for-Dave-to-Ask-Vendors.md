@@ -10,6 +10,7 @@
 1. Can you copy/paste one model into another model to build a mode complex model?
 1. Can you import a model into another so you can use its functionality without copying the actual model) Eg like a java import
 1. Can you reference another model without importing it 
+1. Is it possible to create DMN models that can create or modify other DMN models?
 
 ## Syntax Checking 
 1. How are syntax errors indicated to the user (cryptic or plain English text). 
@@ -39,6 +40,14 @@
 1. call a DMN execution engine using REST API and passing the DMN XML and the input
 1. other ways to invoke a decision?
 
+## Execution of External Components from within the DMN Model
+1. can it make a REST API call
+1. Can it invoke a DLL (on a Windows platform), or a shell command
+1. Can it invoke other components on other operating systems 
+1. Can it support parallel execution of those external components?
+
+## Auditing (how would I get answers to these questions)
+ see list in appendix A
 # Generic Open-Ended Questions
 
 ## Functionality
@@ -68,11 +77,13 @@
 1. Does the tool support deployment of DMN models as executable services (e.g., as part of a business process management system)?
 1. Is there support for decision automation and real-time decision execution?
 1. Can models be exported in formats like XML or JSON for integration with other systems?
+1. How is monitoring of production execution achieved
+1. Can DMN models be written to monitor the execution of other DMN models? How would this be done?
 
-## Performance and Scalability
+## Performance and Scalability (are these handled in the tool or by some other tool)
 1. How well does the tool perform with large and complex decision models? Actual examples of models with statistics?
 1. How does it handle high volumes of decision requests in real-time? Again - actual examples
-1. How is scalability achieved in enterprise environments?
+1. How is scalability achieved in enterprise environments? How would a 100 million transaction batch execution be handled. How would real time high response be achieved withe high volumes of transactions. 
 
 ## Cost and Licensing
 1. What is the pricing structure (subscription-based, one-time purchase, open source)?
@@ -103,8 +114,33 @@
 1. Can the tool be customized to fit specific business needs or integrated with custom plugins?
 1. Are there options for extending the tool’s features or incorporating custom decision logic?
 
-
-
+# Appendix A Impact Analysis
+1. Find gaps or overlaps in the effective date ranges of a set of decision services (particularly the ones deployed in production)
+2. Find all versions of a decision service along with its effective date range
+3. Find which objects have changed from one version to another (If differences are detected then we can use the DIFF functionality to dig deeper and see exactly what changed)
+4. Find attributes/entities defined in the vocabulary that are not used in any rule
+5. Find all values/ranges against which a given attribute is tested in conditions [across all decision services that employ that vocab]
+6. Find all values that a given attribute is assigned as part of an action [across all decision services that employ that vocab]
+7. Find all disabled decision tables that are referred to in one or more DRDs
+8. Find any decision tables that have no rules (but do have rule statements)
+9. Find any decision table that has a rule statement with no corresponding rule
+10. Find all test cases for a given DRD
+11. Find any DRD that does not have a test case
+12. Find all DRDs that refer to a given decision table
+13. Find all decision tables that have unresolved ambiguities
+14. Find all decision tables that have missing rules
+15. Find all decision tables that are still flagged as invalid
+16. Find all test cases whose test values do not match up with the condition values tested in the decision tables
+17. Find all rules for which there is no test case
+18. Find all mutually exclusive decision tables (by virtue of their preconditions)
+19. Find all decision tables that a particular decision table X depends on (i.e the decision tables whose actions show up as conditions on decision table X – used recursively this could be the basis of a decision table dependency diagram)
+20. Find all the test cases that cause a particular rule to fire
+21. Find all decision tables that are not used in any DRD (maybe we forgot to connect it into a DRD)
+22. Find all decision tables that are used in more than one DRD (this is very important to know since a change to that decision table will affect all the flows where it is used)
+23. Find all the decision tables modified after a particular date or by a particular person
+24. Find all the decision tables/DRDs that are currently deployed on a specified server
+25. Find any decision tables where there is a difference in the values or value ranges of the same attribute used in a condition
+# Appendix B Scoring Grid
 Criteria | Weight (1-5) | Tool 1 | Tool 2  | Tool 3  | Tool 4 | Tool 5 | Tool 6
 -|-|-|-|-|-|-|-
 **Functionality** | 5 |   |   |   |   |   |  
