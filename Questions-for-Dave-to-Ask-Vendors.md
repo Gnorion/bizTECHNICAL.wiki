@@ -106,43 +106,43 @@
 
 
 Criteria | Weight (1-5) | Tool 1 Score (1-5) | Tool 2 Score (1-5) | Tool 3 Score (1-5) | Weighted Tool 1 | Weighted Tool 2 | Weighted Tool 3
--- | -- | -- | -- | -- | -- | -- | --
-1. Functionality | 5 |   |   |   |   |   |  
+-|-|-|-|-|-|-|-
+**Functionality** | 5 |   |   |   |   |   |  
 Full DMN Compliance | 5 |   |   |   |   |   |  
 Support for Decision Tables, etc. | 4 |   |   |   |   |   |  
 Support for FEEL | 3 |   |   |   |   |   |  
-2. Ease of Use | 4 |   |   |   |   |   |  
+Ease of Use** | 4 |   |   |   |   |   |  
 User-friendly Interface | 4 |   |   |   |   |   |  
 Learning Curve | 3 |   |   |   |   |   |  
 Drag-and-Drop Features | 3 |   |   |   |   |   |  
-3. Collaboration | 4 |   |   |   |   |   |  
+**Collaboration** | 4 |   |   |   |   |   |  
 Real-Time Collaboration | 4 |   |   |   |   |   |  
 Version Control | 3 |   |   |   |   |   |  
 Role-Based Access | 3 |   |   |   |   |   |  
-4. Integration | 5 |   |   |   |   |   |  
+**Integration** | 5 |   |   |   |   |   |  
 Integration with BPM/RPA Tools | 5 |   |   |   |   |   |  
 API Support | 4 |   |   |   |   |   |  
 Cloud/On-Premise Integration | 4 |   |   |   |   |   |  
-5. Deployment & Execution | 5 |   |   |   |   |   |  
+**Deployment & Execution **| 5 |   |   |   |   |   |  
 Decision Service Deployment | 5 |   |   |   |   |   |  
 Real-Time Execution | 4 |   |   |   |   |   |  
 Model Export (XML, JSON) | 3 |   |   |   |   |   |  
-6. Performance & Scalability | 4 |   |   |   |   |   |  
+**Performance & Scalability** | 4 |   |   |   |   |   |  
 Handling Large Models | 4 |   |   |   |   |   |  
 High Volume Decision Processing | 5 |   |   |   |   |   |  
-7. Cost & Licensing | 3 |   |   |   |   |   |  
+**Cost & Licensing** | 3 |   |   |   |   |   |  
 Pricing Model | 4 |   |   |   |   |   |  
 Free Trial/Version Availability | 3 |   |   |   |   |   |  
-8. Vendor Support & Community | 4 |   |   |   |   |   |  
+**Vendor Support & Community** | 4 |   |   |   |   |   |  
 Vendor Support (Training, Docs) | 4 |   |   |   |   |   |  
 Active User Community | 3 |   |   |   |   |   |  
-9. Compliance & Security | 3 |   |   |   |   |   |  
+**Compliance & Security** | 3 |   |   |   |   |   |  
 Compliance with Standards (GDPR) | 3 |   |   |   |   |   |  
 Data Security | 4 |   |   |   |   |   |  
-10. Visualization & Reporting | 4 |   |   |   |   |   |  
+**Visualization & Reporting**| 4 |   |   |   |   |   |  
 Visualization Quality | 4 |   |   |   |   |   |  
 Reporting Features | 3 |   |   |   |   |   |  
-11. Extensibility & Customization | 3 |   |   |   |   |   |  
+**Extensibility & Customization** | 3 |   |   |   |   |   |  
 Customization Options | 3 |   |   |   |   |   |  
 Plugin Support | 3 |   |   |   |   |   |  
 
