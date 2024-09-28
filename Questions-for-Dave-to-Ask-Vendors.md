@@ -195,5 +195,8 @@ Take this with a pinch of salt since the categories are a bit ambiguous
 
 ![image](https://github.com/user-attachments/assets/3c519627-a806-419d-81e8-72bec9165702)
 
+### Notes
+DMN does not explicitly declare outputs from a decision (but BVR does)
+
 No BPM yet
 
