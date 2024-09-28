@@ -105,7 +105,7 @@
 
 
 
-Criteria | Weight (1-5) | Tool 1 Score (1-5) | Tool 2 Score (1-5) | Tool 3 Score (1-5) | Weighted Tool 1 | Weighted Tool 2 | Weighted Tool 3
+Criteria | Weight (1-5) | Tool 1 | Tool 2  | Tool 3  | Tool 4 | Tool 5 | Tool 6
 -|-|-|-|-|-|-|-
 **Functionality** | 5 |   |   |   |   |   |  
 Full DMN Compliance | 5 |   |   |   |   |   |  
