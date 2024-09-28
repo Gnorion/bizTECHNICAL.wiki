@@ -1,11 +1,28 @@
 # Specific Detailed Questions
 ## Modeling
 Model editor - web based or locally installed, 
-where are model stored? central repository, separate files
-## Syntax Checking
+where are models stored? central repository, separate files
+Is it possible to have a single decision model process many test cases in a single execution or does the model need to be invoked for each test case.
+i.e in production can a user send many different transactions in one call or does each transaction require a separate call?(eg TLP)
+Can decision tables execute FEEL expressions?
+Can FEEL expressions execute decision tables (for example in a loop, passing many different values)
+Can you copy/paste one model into another model to build a mode complex model?
+Can you import a model into another so you can use its functionality without copying the actual model) Eg like a java import
+Can 
+## Syntax Checking 
+How are syntax errors indicated to the user (cryptic or English). Does it tell how to fix the error?
 ## Validation
+Logic checks for a) rules may conflict, b) rules may be missing, c) rules may be redundant
+Checks for inputs not used or inputs not supplied
+Checks for mismatched values eg we set "average" in one place but test "avg" in another
+Validation checks applied to tables and or expressions?
+Checks on the dependency arrows in the DRD? Do they connected the right things?
 ## Testing
+Test data generation? manual and or automatic
 ## Deployment
+DMN model deployed as is (no other coding required)? - runs in a DMN execution engine
+Or some compiling to an executable form?
+Or must be implemented in some other tool?
 ## Client invocation in production
 1. call a deployed decision using REST API just passing input data
 1. call a DMN execution engine using REST API and passing the DMN XML and the input
@@ -15,8 +32,8 @@ where are model stored? central repository, separate files
 ## Functionality
 1. Does the tool support full DMN 1.x (or latest) compliance?
 1. Can the tool handle all DMN components (Decision Tables, Decision Requirements Diagrams, Knowledge Models, etc.)?
-1. Does it support modeling decision logic through FEEL (Friendly Enough Expression Language)?
-1. How well does it integrate with BPMN (Business Process Model and Notation) or CMMN (Case Management Model and Notation) models if needed?
+1. Does it support modeling decision logic through FEEL (Friendly Enough Expression Language) or additional languages (eg js or java etc)?
+1. How does it integrate with BPMN (Business Process Model and Notation) or CMMN (Case Management Model and Notation) models if needed?
 1. Can it handle both simple and complex decision logic effectively?
 1. Are there built-in testing, validation, or simulation features for decisions?
 ## Ease of Use
