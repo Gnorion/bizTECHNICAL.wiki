@@ -1,5 +1,6 @@
 * MEP added Impact Analysis questions in Appendix A
 * MEP added scoring grid in Appendix B
+* MEP added vendor support for validation as of 2021 in Appendix C
 
 # SECTION 1 Specific Detailed Questions
 
@@ -145,6 +146,8 @@
 23. Find all the decision tables modified after a particular date or by a particular person
 24. Find all the decision tables/DRDs that are currently deployed on a specified server
 25. Find any decision tables where there is a difference in the values or value ranges of the same attribute used in a condition
+
+
 # Appendix B Scoring Grid
 Criteria | Weight (1-5) | Tool 1 | Tool 2  | Tool 3  | Tool 4 | Tool 5 | Tool 6
 -|-|-|-|-|-|-|-
@@ -187,4 +190,7 @@ Reporting Features | 3 |   |   |   |   |   |  
 Customization Options | 3 |   |   |   |   |   |  
 Plugin Support | 3 |   |   |   |   |   |  
 
+# Appendix C Vendor support for validation
+
+![image](https://github.com/user-attachments/assets/a5504831-75bc-4b0b-87af-d955d161ee88)
 
