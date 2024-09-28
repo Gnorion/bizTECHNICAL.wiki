@@ -111,7 +111,7 @@ Criteria | Weight (1-5) | Tool 1 | Tool 2  | Tool 3  | Tool 4 | Tool 5 | Tool 6
 Full DMN Compliance | 5 |   |   |   |   |   |  
 Support for Decision Tables, etc. | 4 |   |   |   |   |   |  
 Support for FEEL | 3 |   |   |   |   |   |  
-Ease of Use** | 4 |   |   |   |   |   |  
+**Ease of Use** | 4 |   |   |   |   |   |  
 User-friendly Interface | 4 |   |   |   |   |   |  
 Learning Curve | 3 |   |   |   |   |   |  
 Drag-and-Drop Features | 3 |   |   |   |   |   |  
