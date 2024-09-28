@@ -191,6 +191,7 @@ Customization Options | 3 |   |   |   |   |   |  
 Plugin Support | 3 |   |   |   |   |   |  
 
 # Appendix C Vendor support for validation
+Take this with a pinch of salt since the categories are a bit ambiguous
 
 ![image](https://github.com/user-attachments/assets/9227594d-d325-4e5f-b498-6b129389ad3a)
 
