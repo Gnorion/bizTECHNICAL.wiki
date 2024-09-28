@@ -1,7 +1,7 @@
-**MEP added Impact Analysis questions in Appendix A**
-**MEP added scoring grid in Appendix B**
+* MEP added Impact Analysis questions in Appendix A
+* MEP added scoring grid in Appendix B
 
-# Specific Detailed Questions
+# SECTION 1 Specific Detailed Questions
 
 ## Modeling
 1. Model editor - web based or locally installed, 
@@ -51,7 +51,9 @@
 
 ## Auditing (how would I get answers to these questions)
  see list in appendix A
-# Generic Open-Ended Questions
+
+
+# SECTION 2 Generic Open-Ended Questions
 
 ## Functionality
 1. Does the tool support full DMN 1.x (or latest) compliance?
