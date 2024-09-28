@@ -1,16 +1,18 @@
 # Specific Detailed Questions
 ## Modeling
-Model editor - web based or locally installed, 
-where are models stored? central repository, separate files
-Is it possible to have a single decision model process many test cases in a single execution or does the model need to be invoked for each test case.
-i.e in production can a user send many different transactions in one call or does each transaction require a separate call?(eg TLP)
-Can decision tables execute FEEL expressions?
-Can FEEL expressions execute decision tables (for example in a loop, passing many different values)
-Can you copy/paste one model into another model to build a mode complex model?
-Can you import a model into another so you can use its functionality without copying the actual model) Eg like a java import
-Can 
+1. Model editor - web based or locally installed, 
+1. where are models stored? central repository, separate files
+1. Is it possible to have a single decision model process many test cases in a single execution or does the model need to be invoked for each test case.
+1. i.e in production can a user send many different transactions in one call or does each transaction require a separate call?(eg TLP)
+1. Can decision tables execute FEEL expressions?
+1. Can FEEL expressions execute decision tables (for example in a loop, passing many different values)
+1. Can you copy/paste one model into another model to build a mode complex model?
+1. Can you import a model into another so you can use its functionality without copying the actual model) Eg like a java import
+1. Can you reference another model without importing it 
 ## Syntax Checking 
-How are syntax errors indicated to the user (cryptic or English). Does it tell how to fix the error?
+1. How are syntax errors indicated to the user (cryptic or plain English text). 
+1. Does it tell how to fix the error?
+1. Is there a summary of errors?
 ## Validation
 Logic checks for a) rules may conflict, b) rules may be missing, c) rules may be redundant
 Checks for inputs not used or inputs not supplied
@@ -18,11 +20,12 @@ Checks for mismatched values eg we set "average" in one place but test "avg" in 
 Validation checks applied to tables and or expressions?
 Checks on the dependency arrows in the DRD? Do they connected the right things?
 ## Testing
-Test data generation? manual and or automatic
+1. Test data generation? manual and or automatic
+1. How are test cases executed? separate test environment? or can you create DMN models that can run tests of other DMN models
 ## Deployment
-DMN model deployed as is (no other coding required)? - runs in a DMN execution engine
-Or some compiling to an executable form?
-Or must be implemented in some other tool?
+1. DMN model deployed as is (no other coding required)? - runs in a DMN execution engine
+1. Or some compiling to an executable form?
+1. Or must be implemented in some other tool?
 ## Client invocation in production
 1. call a deployed decision using REST API just passing input data
 1. call a DMN execution engine using REST API and passing the DMN XML and the input
