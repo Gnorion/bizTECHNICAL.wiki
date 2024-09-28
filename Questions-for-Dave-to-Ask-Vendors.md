@@ -123,7 +123,7 @@ Role-Based Access | 3 |   |   |   |   |   |  
 Integration with BPM/RPA Tools | 5 |   |   |   |   |   |  
 API Support | 4 |   |   |   |   |   |  
 Cloud/On-Premise Integration | 4 |   |   |   |   |   |  
-**Deployment & Execution **| 5 |   |   |   |   |   |  
+**Deployment & Execution**| 5 |   |   |   |   |   |  
 Decision Service Deployment | 5 |   |   |   |   |   |  
 Real-Time Execution | 4 |   |   |   |   |   |  
 Model Export (XML, JSON) | 3 |   |   |   |   |   |  
