@@ -23,6 +23,7 @@
                }
 }
 ```
+## The Code
 ```
 {// DEFINE SOME FUNCTIONS
 transpose  : function(X)   
