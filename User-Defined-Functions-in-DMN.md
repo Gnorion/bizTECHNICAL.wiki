@@ -12,6 +12,7 @@ More here: https://docs.camunda.org/manual/7.14/user-guide/dmn-engine/feel/custo
 
 # Examples
 ## Function Defined Inside an Expression
+Details here: [[Functions Defined Inside An Expression]]
 ## Function Defined Using a BKM
 Details here: https://docs.camunda.io/docs/components/modeler/dmn/
 ## Function Defined Using java
