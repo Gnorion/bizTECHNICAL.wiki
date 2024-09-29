@@ -51,3 +51,19 @@ multiplyMatrices: function (X,Y)            // size cols(X) = size rows(Y)
     }
 }.M  // return just the results (ignore all the extra stuff)
 ```
+```
+INPUT CONTEXT
+{"M1":
+[
+  [ 1, 0, 0 ],
+  [ 1, 1, 0 ],
+  [ 0, 1, 0 ]
+ ],
+"M2":
+[
+  [ 1, 1, 1 ],
+  [ 3, 5, 7 ],
+  [ 3, 6, 9 ]
+  ]
+}
+```
