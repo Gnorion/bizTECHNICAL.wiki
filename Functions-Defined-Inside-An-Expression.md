@@ -1,8 +1,13 @@
-![image](https://github.com/user-attachments/assets/3cfd52fb-bdd4-4fed-8453-5328f9a6a7e6)
+## The Model
+![image](https://github.com/user-attachments/assets/d4b2177e-dbf1-4fe4-90d1-1119c14b3a61)
 
+# The Expressions
+![image](https://github.com/user-attachments/assets/9dfa2bb7-d43a-45e9-98c8-1888f8d9cc45)
+
+## The Inputs
 ![image](https://github.com/user-attachments/assets/72512aff-bd10-4480-8619-d7870687e635)
 
-## Results
+## The Outputs
 ```
 2024-09-29T18:32:27.536Z evaluating literal expression matrix functions
 { 
