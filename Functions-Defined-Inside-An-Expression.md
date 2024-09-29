@@ -1,7 +1,7 @@
 ## The Model
 ![image](https://github.com/user-attachments/assets/d4b2177e-dbf1-4fe4-90d1-1119c14b3a61)
 
-# The Expressions
+## The Expressions
 ![image](https://github.com/user-attachments/assets/9dfa2bb7-d43a-45e9-98c8-1888f8d9cc45)
 
 ## The Inputs
