@@ -23,4 +23,31 @@
                }
 }
 ```
+```
+{// DEFINE SOME FUNCTIONS
+transpose  : function(X)   
+  for row in 1..count(X)                    // for each row in X
+      return for col in 1..count(X[1])      // for each column in X
+             return  X[col][row],           // switch row and column
 
+addMatrices: function(X,Y)                  // dimensions must be the same
+  for row in 1..count(X)                    // for each row in X      
+    return for col in 1..count(X[1])        // for each column in X
+       return  X[row][col] + Y[row][col],   // add corresponding elements
+  
+multiplyMatrices: function (X,Y)            // size cols(X) = size rows(Y)
+  for i in 1..count(X)                      // for each row in X
+    return for j in 1..count(Y[1])          // for each column in Y
+           return sum(for k in 1..count(Y)  // sum for each col in X, row in Y
+              return  X[i][k]*Y[k][j]),     // product 
+  
+// INVOKE THE FUNCTIONS DEFINED ABOVE  
+ M: {tM1:transpose(M1),
+     tM2:transpose(M2),
+     M1andM2: addMatrices(M1,M2),
+     tM1plusttM2: addMatrices(transpose(M1),transpose(M2)),
+     M1M2: multiplyMatrices(M1,M2),
+     M2M1: multiplyMatrices(M2,M1)
+    }
+}.M  // return just the results (ignore all the extra stuff)
+```
