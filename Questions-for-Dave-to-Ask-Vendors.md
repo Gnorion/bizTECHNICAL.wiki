@@ -36,8 +36,8 @@
 
 ## Deployment
 1. DMN model deployed as is (no other coding required)? - runs in a DMN execution engine
-1. Or some compiling to an executable form?
-1. Or must be implemented in some other tool?
+1. Or some compiling to an executable form? What forms - java? other?
+1. Or must be implemented in some other tool by technical folks?
 
 ## Client invocation in production
 1. call a deployed decision using REST API just passing input data
